@@ -34,6 +34,7 @@ void main() {
             System.out.println("INVALID CHOICE ");
         }
 
+
         System.out.println("Thanks for playing!");
         System.out.println("Do you wanna play again ? ");
         String playAgain = scanner.nextLine();
