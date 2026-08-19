@@ -3,6 +3,8 @@ void main() {
     Random random = new Random();
     Scanner scanner = new Scanner(System.in);
 
+    System.out.println("Welcome to Rock Scissors Paper 😁 ");
+
     boolean running = true;
 
     while (running) {
@@ -10,8 +12,11 @@ void main() {
         int randomNumber = random.nextInt(stuffs.length);
         String stuff = stuffs[randomNumber];
 
-        System.out.println("Enter your choice (Paper - Rock - Scissors) ");
+        System.out.println("Enter your choice (Paper📃 - Rock🪨 - Scissors✂️) ");
         String choice = scanner.nextLine();
+
+        System.out.println("You chose " + choice);
+        System.out.println("Computer chose " + stuff);
 
         if ((!choice.equalsIgnoreCase("Rock")) && (!choice.equalsIgnoreCase("Paper") && !choice.equalsIgnoreCase("Scissors"))) {
             System.out.println("Invalid choice");
@@ -19,17 +24,16 @@ void main() {
         } else if ((stuff.equalsIgnoreCase("Scissors") && choice.equalsIgnoreCase("Rock")) ||
                 (stuff.equalsIgnoreCase("Rock") && choice.equalsIgnoreCase("Paper")) ||
                 (stuff.equalsIgnoreCase("Paper") && choice.equalsIgnoreCase("Scissors"))) {
-            System.out.println("You won");
+            System.out.println("You won the game! 🏆🏆");
+            System.out.println(choice + " beats " + stuff);
         } else if (choice.equalsIgnoreCase(stuff)) {
-            System.out.println("You Tied");
+            System.out.println("You tied the game 🤝🤝");
         } else {
-            System.out.println("You Lost");
+            System.out.println("You lost the game 😔😔");
+            System.out.println(stuff + " beats " + choice);
         }
 
-        System.out.println("You chose " + choice);
-        System.out.println("Computer chose " + stuff);
-
-        System.out.println("Thanks for playing!");
+        System.out.println("Thanks for playing! 😘");
 
 
         String playAgain ;
